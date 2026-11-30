@@ -24,23 +24,40 @@
           <!--<label for="room">Raum</label>-->
           <label>Etage:</label>
           <!--<input id="room" name="room" required />-->
-          <select>
-            <option value="Raum 1">Etage 1</option>
-            <option value="Raum 1">Etage 2</option>
-            <option value="Raum 1">Etage 3</option>
-            <option value="Raum 1">Etage 4</option>
+          <select required>
+            <option value="">--Etage aussuchen--</option>
+            <option value="Etage1">Etage 1</option>
+            <option value="Etage2">Etage 2</option>
+            <option value="Etage3">Etage 3</option>
+            <option value="Etage4">Etage 4</option>
           </select>
           <label>Raum auswaehlen:</label>
           <!--<input id="room" name="room" required />-->
-          <select>
-            <option value="Raum 1">Raum 1</option>
-            <option value="Raum 1">Raum 2</option>
-            <option value="Raum 1">Raum 3</option>
-            <option value="Raum 1">Raum 4</option>
+          <select required>
+            <option value="">--Raum aussuchen--</option>
+            <option value="Raum1">Raum 1</option>
+            <option value="Raum2">Raum 2</option>
+            <option value="Raum3">Raum 3</option>
+            <option value="Raum4">Raum 4</option>
           </select>
 
           <!-- Hier ergänzt ihr später Problemfeld und Button. -->
           <br />
+          <div>
+            <label class="mt-5" for="textarea"
+              >Geben Sie Ihr Problem ein:</label
+            >
+          </div>
+          <div>
+            <textarea
+              name="textarea"
+              id="textarea"
+              rows="5"
+              placeholder="Mein Problem ist..."
+              class="w-100"
+              required
+            ></textarea>
+          </div>
           <div class="text-center">
             <button
               class="btn justify-content-center align-items-center btn-primary mt-4"
@@ -50,7 +67,9 @@
             </button>
           </div>
         </form>
-
+        <div class="card w-50 p-4 mt-5" id="result">
+          <p>TESTTESTTEST</p>
+        </div>
         <!-- Hier ergänzt ihr später den Ergebnisbereich. -->
       </div>
     </main>
