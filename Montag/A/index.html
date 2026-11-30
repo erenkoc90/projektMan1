@@ -6,16 +6,53 @@
     <title>WLAN-Störung melden</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <main>
-      <h1>WLAN-Störung melden</h1>
-      <form id="ticket-form">
-        <label for="room">Raum</label>
-        <input id="room" name="room" required />
-        <!-- Hier ergänzt ihr später Problemfeld und Button. -->
-      </form>
-      <!-- Hier ergänzt ihr später den Ergebnisbereich. -->
+      <div
+        id="card1"
+        class="container card p-10 d-flex justify-content-center align-items-center w-50"
+      >
+        <h1 class="d-flex justify-content-center align-items-center">
+          WLAN-Störung melden
+        </h1>
+        <form class="p-4" id="ticket-form">
+          <!--<label for="room">Raum</label>-->
+          <label>Etage:</label>
+          <!--<input id="room" name="room" required />-->
+          <select>
+            <option value="Raum 1">Etage 1</option>
+            <option value="Raum 1">Etage 2</option>
+            <option value="Raum 1">Etage 3</option>
+            <option value="Raum 1">Etage 4</option>
+          </select>
+          <label>Raum auswaehlen:</label>
+          <!--<input id="room" name="room" required />-->
+          <select>
+            <option value="Raum 1">Raum 1</option>
+            <option value="Raum 1">Raum 2</option>
+            <option value="Raum 1">Raum 3</option>
+            <option value="Raum 1">Raum 4</option>
+          </select>
+
+          <!-- Hier ergänzt ihr später Problemfeld und Button. -->
+          <br />
+          <div class="text-center">
+            <button
+              class="btn justify-content-center align-items-center btn-primary mt-4"
+              type="submit"
+            >
+              Störung melden
+            </button>
+          </div>
+        </form>
+
+        <!-- Hier ergänzt ihr später den Ergebnisbereich. -->
+      </div>
     </main>
   </body>
 </html>
