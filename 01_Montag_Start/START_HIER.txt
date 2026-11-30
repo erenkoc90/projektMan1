@@ -1,0 +1,5 @@
+MONTAG · STARTGERÜST
+
+Öffnet index.html aus dem entpackten Ordner lokal im Browser. Lasst alle drei Dateien zusammen und verwendet nur fiktive Daten.
+
+Vervollständigt Problemfeld, Button und Ergebnisbereich wie in Blatt 1. Testet heute vor allem Sichtbarkeit, Beschriftungen und Tastaturreihenfolge. Eine sichtbare Ticketverarbeitung ist noch nicht Teil des Starts.
