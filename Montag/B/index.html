@@ -6,16 +6,31 @@
     <title>WLAN-Störung melden</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <main>
-      <h1>WLAN-Störung melden</h1>
-      <form id="ticket-form">
-        <label for="room">Raum</label>
-        <input id="room" name="room" required />
-        <!-- Hier ergänzt ihr später Problemfeld und Button. -->
-      </form>
-      <!-- Hier ergänzt ihr später den Ergebnisbereich. -->
+      <div
+        id="card1"
+        class="container card p-10 d-flex justify-content-center align-items-center w-50
+      >
+        <h1 class="d-flex justify-content-center align-items-center>
+          WLAN-Störung melden
+        </h1>
+        <form class="p-4" id="ticket-form">
+          <label for="room">Raum</label>
+          <input id="room" name="room" required />
+          <!-- Hier ergänzt ihr später Problemfeld und Button. -->
+          <button class="btn btn-primary mt-5" type="submit">
+            Störung melden
+          </button>
+        </form>
+
+        <!-- Hier ergänzt ihr später den Ergebnisbereich. -->
+      </div>
     </main>
   </body>
 </html>
