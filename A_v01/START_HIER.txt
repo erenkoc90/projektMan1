@@ -1,0 +1,15 @@
+FEHLERKARTE A · FERTIGE VERSION (A_v01)
+
+Öffnet index.html direkt im Browser (Doppelklick). Alle drei Dateien bleiben zusammen.
+Es werden keine Daten versendet oder dauerhaft gespeichert; verwendet nur fiktive Daten.
+
+Umgesetzt aus dem Backlog:
+1. Ort erfassen – Etage und Raum sind Pflichtfelder und erscheinen in der Bestätigung.
+2. Lokalen Support ausgeben – Kontaktdaten stehen unter dem Formular und in jeder Bestätigung.
+3. Reine Leerzeichen abweisen – eine Beschreibung aus nur Leerzeichen wird abgelehnt.
+4. Leere Pflichtfelder erkennen – jedes Feld bekommt eine eigene Fehlermeldung; das erste fehlerhafte Feld wird fokussiert.
+5. Fehlerbeschreibung erfassen – Text wird ohne Rand-Leerzeichen übernommen, Zeichenzähler bis 500.
+6. Hilfe zur Raumangabe bereitstellen – Hilfebox mit Hinweisen zur Raumnummer.
+
+Testablauf: Formular leer absenden, danach nur Leerzeichen als Beschreibung eingeben,
+zum Schluss gültige fiktive Daten senden und die Bestätigung prüfen.
