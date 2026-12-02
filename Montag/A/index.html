@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
-  <body>
+  <body class="bg-light">
     <main>
       <div
         id="card1"
@@ -20,23 +20,33 @@
         <h1 class="text-center">WLAN-Störung melden</h1>
 
         <form class="p-4 w-100" id="ticket-form">
-          <label for="etage">Etage:</label>
-          <select name="etage" id="etage" required>
-            <option value="">--Etage aussuchen--</option>
-            <option value="Etage1">Etage 1</option>
-            <option value="Etage2">Etage 2</option>
-            <option value="Etage3">Etage 3</option>
-            <option value="Etage4">Etage 4</option>
-          </select>
+          <div class="container d-flex flex-column gap-2">
+            <label for="building">Ort:</label>
+            <input
+              type="text"
+              id="building"
+              name="building"
+              placeholder="Bitte Adresse eingeben"
+              required
+            />
+            <label for="etage">Etage:</label>
+            <select name="etage" id="etage" required>
+              <option value="">--Etage aussuchen--</option>
+              <option value="Etage1">Etage 1</option>
+              <option value="Etage2">Etage 2</option>
+              <option value="Etage3">Etage 3</option>
+              <option value="Etage4">Etage 4</option>
+            </select>
 
-          <label for="raum">Raum auswählen:</label>
-          <select name="raum" id="raum" required>
-            <option value="">--Raum aussuchen--</option>
-            <option value="Raum1">Raum 1</option>
-            <option value="Raum2">Raum 2</option>
-            <option value="Raum3">Raum 3</option>
-            <option value="Raum4">Raum 4</option>
-          </select>
+            <label for="raum">Raum auswählen:</label>
+            <select name="raum" id="raum" required>
+              <option value="">--Raum aussuchen--</option>
+              <option value="Raum1">Raum 1</option>
+              <option value="Raum2">Raum 2</option>
+              <option value="Raum3">Raum 3</option>
+              <option value="Raum4">Raum 4</option>
+            </select>
+          </div>
 
           <div class="mt-4">
             <label for="textarea">Geben Sie Ihr Problem ein:</label>
@@ -53,15 +63,17 @@
           </div>
 
           <div class="text-center">
-            <button class="btn btn-primary mt-4" type="submit" id="submit">
+            <button class="btn btn-success mt-4" type="submit" id="submit">
               Störung melden
             </button>
           </div>
         </form>
-
-        <div class="card w-75 p-4 mt-3" id="result">
-          <p id="result-text" class="mb-0"></p>
-        </div>
+      </div>
+      <div
+        class="container d-flex flex-column justify-content-center align-items-center card w-50 p-4 mt-3"
+        id="result"
+      >
+        <p id="result-text" class="mb-0"></p>
       </div>
     </main>
   </body>

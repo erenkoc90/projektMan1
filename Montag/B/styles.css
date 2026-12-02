@@ -13,3 +13,9 @@ h1 {
 .btn1 {
   margin-left: 150px;
 }
+.cont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
