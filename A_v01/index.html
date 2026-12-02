@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WLAN-Störung melden</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div id="card1" class="karte">
+        <h1>WLAN-Störung melden</h1>
+        <p class="untertitel">
+          Melden Sie eine WLAN-Störung mit Ort und kurzer Fehlerbeschreibung.
+          Alle Felder sind Pflichtfelder.
+        </p>
+
+        <noscript>
+          <p class="hinweis">
+            Diese Seite benötigt JavaScript, damit die Meldung geprüft und
+            angezeigt werden kann.
+          </p>
+        </noscript>
+
+        <form id="ticket-form" class="ticket-form" novalidate>
+          <div id="status" class="status" role="status" aria-live="polite"></div>
+
+          <fieldset class="ort">
+            <legend class="gruppen-titel">Ort der Störung</legend>
+
+            <div class="feld">
+              <label class="feld-label" for="etage">
+                Etage
+                <span class="pflicht" aria-hidden="true">*</span>
+              </label>
+              <select
+                class="eingabe"
+                id="etage"
+                name="etage"
+                required
+                aria-describedby="etage-hilfe etage-fehler"
+              >
+                <option value="">-- Etage aussuchen --</option>
+                <option value="Etage1">Etage 1</option>
+                <option value="Etage2">Etage 2</option>
+                <option value="Etage3">Etage 3</option>
+                <option value="Etage4">Etage 4</option>
+              </select>
+              <p class="hilfe-text" id="etage-hilfe">
+                Die Etage finden Sie auf dem Schild im Treppenhaus oder im
+                Aufzug.
+              </p>
+              <p class="feld-fehler" id="etage-fehler"></p>
+            </div>
+
+            <div class="feld">
+              <label class="feld-label" for="raum">
+                Raum
+                <span class="pflicht" aria-hidden="true">*</span>
+              </label>
+              <select
+                class="eingabe"
+                id="raum"
+                name="raum"
+                required
+                aria-describedby="raum-hilfe raum-fehler"
+              >
+                <option value="">-- Raum aussuchen --</option>
+                <option value="Raum1">Raum 1</option>
+                <option value="Raum2">Raum 2</option>
+                <option value="Raum3">Raum 3</option>
+                <option value="Raum4">Raum 4</option>
+              </select>
+
+              <div class="hilfe-box" id="raum-hilfe">
+                <p class="hilfe-box-titel">Hilfe zur Raumangabe</p>
+                <ul>
+                  <li>
+                    Die Raumnummer steht auf dem Türschild direkt neben der
+                    Tür.
+                  </li>
+                  <li>
+                    Wählen Sie zuerst die Etage und danach den Raum, in dem
+                    die Störung auftritt.
+                  </li>
+                  <li>
+                    Ist Ihr Raum nicht dabei, wählen Sie den nächstgelegenen
+                    Raum und ergänzen Sie den genauen Ort in der
+                    Fehlerbeschreibung.
+                  </li>
+                </ul>
+              </div>
+
+              <p class="feld-fehler" id="raum-fehler"></p>
+            </div>
+          </fieldset>
+
+          <div class="feld">
+            <label class="feld-label" for="beschreibung">
+              Fehlerbeschreibung
+              <span class="pflicht" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              class="eingabe"
+              name="beschreibung"
+              id="beschreibung"
+              rows="5"
+              maxlength="500"
+              placeholder="Mein Problem ist..."
+              required
+              aria-describedby="beschreibung-hilfe beschreibung-fehler beschreibung-zaehler"
+            ></textarea>
+            <p class="hilfe-text" id="beschreibung-hilfe">
+              Beschreiben Sie kurz, was nicht funktioniert. Eine Eingabe aus
+              reinen Leerzeichen wird nicht als Beschreibung akzeptiert.
+            </p>
+            <p class="feld-fehler" id="beschreibung-fehler"></p>
+            <p class="zaehler" id="beschreibung-zaehler" aria-live="off">
+              0 / 500 Zeichen
+            </p>
+          </div>
+
+          <div class="absenden-bereich">
+            <button class="absenden" type="submit">Störung melden</button>
+          </div>
+        </form>
+
+        <section
+          class="ergebnis"
+          id="result"
+          aria-labelledby="ergebnis-titel"
+          tabindex="-1"
+          hidden
+        ></section>
+
+        <section class="support" aria-labelledby="support-titel">
+          <h2 id="support-titel">Lokaler Support</h2>
+          <div id="support-info"></div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
