@@ -1,5 +1,0 @@
-FEHLERKARTE A · ÜBUNGSKOPIE
-
-Öffnet index.html aus dem entpackten Ordner lokal im Browser. Lasst alle drei Dateien zusammen und verwendet nur fiktive Daten.
-
-Speichert eine sichtbare Änderung in CSS und ladet neu. Die Darstellung bleibt unverändert. Beschreibt Soll und Ist, prüft eine Vermutung und wiederholt den Test nach der Korrektur. Arbeitet in dieser Kopie, nicht in eurem Hauptstand.
