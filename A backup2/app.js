@@ -108,6 +108,9 @@ if (ticketTableBody) {
       const button = document.createElement("button");
       button.textContent = "Erledigt";
       button.className = "btn btn-success btn-sm ms-2";
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "bottom");
+      button.setAttribute("title", "Klicken, wenn das Ticket erledigt ist");
 
       button.addEventListener("click", () => {
         meldungArray[i].status = "Done";
