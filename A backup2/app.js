@@ -76,19 +76,38 @@ if (ticketTableBody) {
   for (let i = 0; i < meldungArray.length; i++) {
     const zeile = document.createElement("tr");
 
+    // Gespeicherten Status nehmen, sonst "Offen" (auch für alte Meldungen)
+    const status = meldungArray[i].status || "Offen";
+
     const werte = [
       i + 1,
       meldungArray[i].adress,
       meldungArray[i].etage,
       meldungArray[i].raum,
       meldungArray[i].problem,
-      "Offen",
+      status,
     ];
 
     for (const wert of werte) {
       const zelle = document.createElement("td");
       zelle.textContent = wert;
       zeile.appendChild(zelle);
+    }
+
+    // Button "Erledigt" nur bei offenen Meldungen
+    if (status === "Offen") {
+      const statusZelle = zeile.lastChild;
+      const button = document.createElement("button");
+      button.textContent = "Erledigt";
+      button.className = "btn btn-success btn-sm ms-2";
+
+      button.addEventListener("click", () => {
+        meldungArray[i].status = "Done";
+        localStorage.setItem("meldungen", JSON.stringify(meldungArray));
+        statusZelle.textContent = "Done"; // ersetzt auch den Button
+      });
+
+      statusZelle.appendChild(button);
     }
 
     ticketTableBody.appendChild(zeile);
