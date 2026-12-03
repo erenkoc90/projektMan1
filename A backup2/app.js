@@ -2,20 +2,26 @@
 const themeToggleBtn = document.getElementById("theme-toggle");
 const htmlElement = document.documentElement;
 
-// 
+//
 const savedTheme = localStorage.getItem("theme") || "light";
 setTheme(savedTheme);
 
 function setTheme(theme) {
   htmlElement.setAttribute("data-bs-theme", theme);
   localStorage.setItem("theme", theme);
-  
+
   if (theme === "dark") {
     themeToggleBtn.textContent = "☀️ Hell";
-    themeToggleBtn.classList.replace("btn-outline-secondary", "btn-outline-light");
+    themeToggleBtn.classList.replace(
+      "btn-outline-secondary",
+      "btn-outline-light"
+    );
   } else {
     themeToggleBtn.textContent = "🌙 Dunkel";
-    themeToggleBtn.classList.replace("btn-outline-light", "btn-outline-secondary");
+    themeToggleBtn.classList.replace(
+      "btn-outline-light",
+      "btn-outline-secondary"
+    );
   }
 }
 
