@@ -31,7 +31,7 @@ const etageSelect = document.getElementById("etage");
 const raumSelect = document.getElementById("raum");
 const textArea = document.getElementById("textarea");
 const resultParagraph = document.getElementById("result-text");
-
+const standortSelect = document.getElementById("Standort");
 const ticketTableBody = document.getElementById("ticket-table-body");
 
 // Gespeicherte Meldungen laden (leer, falls es noch keine gibt)
@@ -41,6 +41,7 @@ const ausgabeFunction = (event) => {
   event.preventDefault(); // verhindert das Neuladen der Seite
 
   const meldungObj = {
+    standort: standortSelect.options[standortSelect.selectedIndex].text,
     etage: etageSelect.options[etageSelect.selectedIndex].text,
     raum: raumSelect.options[raumSelect.selectedIndex].text,
     problem: textArea.value.trim(),
@@ -59,7 +60,7 @@ const ausgabeFunction = (event) => {
     meldungArray.push(meldungObj);
     localStorage.setItem("meldungen", JSON.stringify(meldungArray));
 
-    resultParagraph.textContent = `Ort: ${meldungObj.adress}, ${meldungObj.etage}, ${meldungObj.raum},\n${meldungObj.problem}`;
+    resultParagraph.textContent = `Ort: ${meldungObj.adress}, Standort: ${meldungObj.standort}, ${meldungObj.etage}, ${meldungObj.raum},\n${meldungObj.problem}`;
     form.reset();
   }
 
@@ -79,9 +80,11 @@ if (ticketTableBody) {
     const werte = [
       i + 1,
       meldungArray[i].adress,
+      meldungArray[i].standort,
       meldungArray[i].etage,
       meldungArray[i].raum,
       meldungArray[i].problem,
+
       "Offen",
     ];
 
