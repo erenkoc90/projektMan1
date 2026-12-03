@@ -32,7 +32,7 @@ themeToggleBtn.addEventListener("click", () => {
 });
 //-------------MAIN CODE--------------------------------------------
 const form = document.getElementById("ticket-form");
-const adresse = document.getElementById("building");
+//const adresse = document.getElementById("building");
 const etageSelect = document.getElementById("etage");
 const raumSelect = document.getElementById("raum");
 const textArea = document.getElementById("textarea");
@@ -51,7 +51,7 @@ const ausgabeFunction = (event) => {
     etage: etageSelect.options[etageSelect.selectedIndex].text,
     raum: raumSelect.options[raumSelect.selectedIndex].text,
     problem: textArea.value.trim(),
-    adress: adresse.value.trim(),
+    //adress: adresse.value.trim(),
   };
 
   if (meldungObj.adress === "" && meldungObj.problem === "") {
@@ -66,7 +66,7 @@ const ausgabeFunction = (event) => {
     meldungArray.push(meldungObj);
     localStorage.setItem("meldungen", JSON.stringify(meldungArray));
 
-    resultParagraph.textContent = `Ort: ${meldungObj.adress}, Standort: ${meldungObj.standort}, ${meldungObj.etage}, ${meldungObj.raum},\n${meldungObj.problem}`;
+    resultParagraph.textContent = `Standort: ${meldungObj.standort}, ${meldungObj.etage}, ${meldungObj.raum},\n${meldungObj.problem}`;
     form.reset();
   }
 
@@ -88,7 +88,7 @@ if (ticketTableBody) {
 
     const werte = [
       i + 1,
-      meldungArray[i].adress,
+      //meldungArray[i].adress,
       meldungArray[i].standort,
       meldungArray[i].etage,
       meldungArray[i].raum,
