@@ -66,7 +66,7 @@ const ausgabeFunction = (event) => {
     meldungArray.push(meldungObj);
     localStorage.setItem("meldungen", JSON.stringify(meldungArray));
 
-    resultParagraph.textContent = `Standort: ${meldungObj.standort}, ${meldungObj.etage}, ${meldungObj.raum},\n${meldungObj.problem}`;
+    resultParagraph.textContent = `Ihre Meldung wurde erfolgreich gespeichert!\nStandort: ${meldungObj.standort}, ${meldungObj.etage}, ${meldungObj.raum},\nProblem: ${meldungObj.problem}`;
     form.reset();
   }
 
