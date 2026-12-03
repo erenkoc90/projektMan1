@@ -44,10 +44,14 @@
               name="building"
               placeholder="Bitte Adresse eingeben"
               required
-              data-bs-toggle="tooltip"
-              data-bs-placement="bottom"
-              title="Bitte waehle den Standort aus, an dem das Problem auftritt"
             />
+            <label for="Standort">Standort:</label>
+            <select name="Standort" id="Standort" required>
+              <option value="">--Standort aussuchen--</option>
+              <option value="GPB.Mitte">Mitte</option>
+              <option value="GPB.Prenzlberg">Prenzlberg</option>
+              <option value="GPB.Neukölln">Neukölln</option>
+            </select>
             <label for="etage">Etage:</label>
             <select
               name="etage"
